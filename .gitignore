@@ -12,3 +12,6 @@ __pycache__/
 
 # Large lecture recordings or temp files if any
 COM7022 - Code Space/*.zip
+
+# Assessment brief: Arden copyright, do not publish
+*Machine Learning - COM7022.pdf
